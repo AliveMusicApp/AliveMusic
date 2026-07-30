@@ -39,11 +39,9 @@ fun App() {
                     val homeViewModel = remember { HomeViewModel() }
                     HomeScreen(viewModel = homeViewModel)
                 }
-
                 composable(Screen.Search.route) {
                     PlaceholderScreen("Search Screen")
                 }
-
                 composable(Screen.Library.route) {
                     PlaceholderScreen("Library Screen")
                 }

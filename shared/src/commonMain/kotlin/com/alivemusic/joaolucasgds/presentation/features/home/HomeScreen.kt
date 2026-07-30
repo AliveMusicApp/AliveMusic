@@ -147,7 +147,6 @@ fun HomeScreenPreview() {
             )
         )
 
-        // Chamamos a função pura
         HomeScreenContent(state = mockState)
     }
 }
