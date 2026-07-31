@@ -25,6 +25,7 @@ dependencyResolutionManagement {
             }
         }
         mavenCentral()
+        maven("https://jitpack.io")
     }
 }
 
@@ -36,3 +37,5 @@ include(":androidApp")
 include(":desktopApp")
 include(":shared")
 include(":webApp")
+
+include(":innertube")

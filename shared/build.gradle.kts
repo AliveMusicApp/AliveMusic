@@ -49,6 +49,7 @@ kotlin {
     sourceSets {
         androidMain.dependencies {
             implementation(libs.compose.uiToolingPreview)
+            implementation(project(":innertube"))
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
